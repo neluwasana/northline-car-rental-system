@@ -3,7 +3,7 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=laravel,php,mysql,html,css,js,bootstrap,git,github,vscode" />
-  <img src="https://img.shields.io/badge/Blade-Template%20Engine-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Blade-Template%20Engine-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" /><br>
 </p>
 
 
