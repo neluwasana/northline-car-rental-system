@@ -1,3 +1,27 @@
+
+<h3>Technologies Used</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,html,css,js,bootstrap,git,github,vscode" />
+</p>
+
+<h3>Template Engine</h3>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Blade-Template%20Engine-red?style=for-the-badge&logo=laravel&logoColor=white" />
+</p>
+
+<h3>Database Tool</h3>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/MySQL-Workbench-blue?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+<p align="left">
+<img src="https://img.shields.io/badge/Blade-Template%20Engine-red?style=for-the-badge&logo=laravel&logoColor=white" />
+</p>
+
+
 # Northline Car Rental System
 
 A web-based car rental management system developed for **Northline Rentals, Sri Lanka**, using Laravel.
