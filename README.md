@@ -2,7 +2,7 @@
 <h3>Technologies Used</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,html,css,js,bootstrap,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,html,css,js,bootstrap,blade-Template,git,github,vscode" />
 </p>
 
 
